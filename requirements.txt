@@ -1,0 +1,5 @@
+earthengine-api==1.7.57
+matplotlib==3.11.2
+pandas==3.1.2
+pdfplumber==0.11.11
+pyshp==3.2.0
